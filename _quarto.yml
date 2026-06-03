@@ -21,7 +21,7 @@ website:
             text: "Project 3 - Jobs Dataset"
           - href: projects/project4.qmd
             text: "Project 4 - [Placeholder]"
-          - href: projects/poster.Rmd
+          - href: projects/poster.html
             text: "Project 5 - Poster & Reflection"
       - href: projects/skills.qmd
         text: Skills
