@@ -1,0 +1,58 @@
+---
+title: "Projects"
+page-layout: full
+toc: false
+---
+
+<div class="section-label">Data Science · Analysis · R · Python</div>
+
+## Featured Projects
+
+```{=html}
+<div class="project-grid">
+
+  <div class="project-card">
+    <h3>Health Financing Analysis</h3>
+    <p>Exploring patterns in global health spending and financing schemes using DuckDB and R.</p>
+    <span class="card-tag">SQL</span>
+    <span class="card-tag">DuckDB</span>
+    <span class="card-tag">R</span>
+    <br>
+    <a class="btn-project" href="Project_2_Template.qmd">View Project →</a>
+  </div>
+
+  <div class="project-card">
+    <h3>Jobs Dataset Analysis</h3>
+    <p>TF-IDF and text analysis of job postings to uncover labor market trends and skill demands.</p>
+    <span class="card-tag">R</span>
+    <span class="card-tag">NLP</span>
+    <span class="card-tag">tidytext</span>
+    <br>
+    <a class="btn-project" href="Project_3_Template.qmd">View Project →</a>
+  </div>
+
+  <div class="project-card">
+    <h3>R package - safecleanr</h3>
+    <p>An R package that provides beginner-friendly tools for common data cleaning tasks.
+    Functions include handling missing values via removal or imputation,
+    safely joining two data frames with key validation, and generating
+    quick summary statistics for numeric columns.</p>
+    <span class="card-tag">R</span>
+    <br>
+    <a class="btn-project" href="https://shahsabin11.github.io/safecleanr/">View Project →</a>
+  </div>
+
+ <div class="project-card">
+    <h3>Insurance app</h3>
+    <p>An insurance app built to determine the charges easily.</p>
+    <span class="card-tag">R</span>
+    <span class="card-tag">posterdown</span>
+    <span class="card-tag">Quarto</span>
+    <br>
+    <a class="btn-project" href="https://m3insurance.streamlit.app/" target="_blank">View Project →</a>
+  </div>
+
+</div>
+
+  
+```

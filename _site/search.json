@@ -1,0 +1,191 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Computer Science and Data Science Student · Lawrence University\n    \n      🔗 LinkedIn\n      🐙 GitHub"
+  },
+  {
+    "objectID": "about.html#background",
+    "href": "about.html#background",
+    "title": "About Me",
+    "section": "Background",
+    "text": "Background\nI am Sabin Ku Shah, a junior at Lawrence University majoring in Computer Science and Data Science. I am originally from Nepal.\nI have a strong interest in natural language processing, and the intersection of data and storytelling. My coursework has spanned statistical modeling, database systems, and neural networks, and I enjoy applying these tools to real-world datasets."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\nLawrence University · Appleton, WI\nB.A. in Data Science (Expected: 2027)\nRelevant coursework: Data Analysis, Database Systems, Neural Networks, Statistical Methods"
+  },
+  {
+    "objectID": "about.html#experience-projects",
+    "href": "about.html#experience-projects",
+    "title": "About Me",
+    "section": "Experience & Projects",
+    "text": "Experience & Projects\nBeyond my coursework, I’ve worked on projects including:"
+  },
+  {
+    "objectID": "about.html#interests",
+    "href": "about.html#interests",
+    "title": "About Me",
+    "section": "Interests",
+    "text": "Interests\nOutside of data science, I enjoy playing soccer and basketball."
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Data Science · Analysis · R · Python"
+  },
+  {
+    "objectID": "projects/index.html#featured-projects",
+    "href": "projects/index.html#featured-projects",
+    "title": "Projects",
+    "section": "Featured Projects",
+    "text": "Featured Projects\n\n\n  \n    Health Financing Analysis\n    Exploring patterns in global health spending and financing schemes using DuckDB and R.\n    SQL\n    DuckDB\n    R\n    \n    View Project →\n  \n\n  \n    Jobs Dataset Analysis\n    TF-IDF and text analysis of job postings to uncover labor market trends and skill demands.\n    R\n    NLP\n    tidytext\n    \n    View Project →\n  \n\n  \n    R package - safecleanr\n    An R package that provides beginner-friendly tools for common data cleaning tasks.\n    Functions include handling missing values via removal or imputation,\n    safely joining two data frames with key validation, and generating\n    quick summary statistics for numeric columns.\n    R\n    \n    View Project →\n  \n\n \n    Insurance app\n    An insurance app built to determine the charges easily.\n    R\n    posterdown\n    Quarto\n    \n    View Project →\n  \n\n\n\n   \n      \n        Open Package Docs ↗\n        →"
+  },
+  {
+    "objectID": "about/index.html",
+    "href": "about/index.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Data Science Student · Lawrence University\n    \n      🔗 LinkedIn\n      🐙 GitHub"
+  },
+  {
+    "objectID": "about/index.html#background",
+    "href": "about/index.html#background",
+    "title": "About Me",
+    "section": "Background",
+    "text": "Background\nI am a junior at Lawrence University majoring in computer science and data science. I am originally from Nepal.\nI have a strong interest in data journalism, natural language processing, and the intersection of data and storytelling. My coursework has spanned statistical modeling, database systems, and neural networks, and I enjoy applying these tools to real-world datasets."
+  },
+  {
+    "objectID": "about/index.html#education",
+    "href": "about/index.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\nLawrence University · Appleton, WI\nB.A. in Data Science (Expected: 2027)\nRelevant coursework: Data Analysis, Database Systems, Computer Science Theory, Statistical Methods"
+  },
+  {
+    "objectID": "about/index.html#experience-projects",
+    "href": "about/index.html#experience-projects",
+    "title": "About Me",
+    "section": "Experience & Projects",
+    "text": "Experience & Projects\nBeyond my coursework, I’ve worked on projects including:\n\nSentiment analysis of horoscope data using tidytext and the AFINN lexicon\nGeopolitical crisis impact analysis on financial markets (Datathon — geoInsights)\nInteractive mapping with Leaflet in Quarto\nR package development"
+  },
+  {
+    "objectID": "about/index.html#interests",
+    "href": "about/index.html#interests",
+    "title": "About Me",
+    "section": "Interests",
+    "text": "Interests\nOutside of data science, I enjoy [add your personal interests here — travel, writing, etc.].\n\nThis website was built with Quarto and maintained on GitHub."
+  },
+  {
+    "objectID": "projects/skills.html",
+    "href": "projects/skills.html",
+    "title": "Skills & Tools",
+    "section": "",
+    "text": "R - tidyverse, ggplot2, tidytext, posterdown, leaflet, magick, av\nPython - pandas, matplotlib, scikit-learn\nSQL - DuckDB, relational database design, DDL/DML\nHTML / CSS - web publishing, Quarto customization\n\n\n\nQuarto - documents, presentations (RevealJS), websites, posters\nGit & GitHub - version control, collaborative workflows\nExcel - Solver optimization, VBA macros, dynamic charts, linear programming\nPosit Cloud / RStudio - primary development environment\n\n\n\nNatural Language Processing - TF-IDF, sentiment analysis (AFINN lexicon), tokenization\nStatistical Modeling - regression, demand curve fitting, power/exponential models\nData Visualization - ggplot2, interactive maps, Leaflet choropleth maps\nDatabase Design - schema design, foreign key constraints, DDL workflows\nLinear Programming - Simplex LP, Solver optimization, multi-plant models"
+  },
+  {
+    "objectID": "projects/skills.html#technical-skills",
+    "href": "projects/skills.html#technical-skills",
+    "title": "Skills & Tools",
+    "section": "",
+    "text": "R - tidyverse, ggplot2, tidytext, posterdown, leaflet, magick, av\nPython - pandas, matplotlib, scikit-learn\nSQL - DuckDB, relational database design, DDL/DML\nHTML / CSS - web publishing, Quarto customization\n\n\n\nQuarto - documents, presentations (RevealJS), websites, posters\nGit & GitHub - version control, collaborative workflows\nExcel - Solver optimization, VBA macros, dynamic charts, linear programming\nPosit Cloud / RStudio - primary development environment\n\n\n\nNatural Language Processing - TF-IDF, sentiment analysis (AFINN lexicon), tokenization\nStatistical Modeling - regression, demand curve fitting, power/exponential models\nData Visualization - ggplot2, interactive maps, Leaflet choropleth maps\nDatabase Design - schema design, foreign key constraints, DDL workflows\nLinear Programming - Simplex LP, Solver optimization, multi-plant models"
+  },
+  {
+    "objectID": "projects/skills.html#domain-interests",
+    "href": "projects/skills.html#domain-interests",
+    "title": "Skills & Tools",
+    "section": "Domain Interests",
+    "text": "Domain Interests\n\nData Journalism - telling data-driven stories for general audiences\nLabor Market Analysis - NLP on job postings, skill demand trends\nHealth Data - health financing, spending patterns, global comparisons\nGeopolitical & Financial Data - crisis impact analysis, capital rotation\nContent Strategy - blog writing, social media analytics"
+  },
+  {
+    "objectID": "projects/skills.html#coursework-highlights",
+    "href": "projects/skills.html#coursework-highlights",
+    "title": "Skills & Tools",
+    "section": "Coursework Highlights",
+    "text": "Coursework Highlights\n\n\n\n\n\n\n\nCourse\nKey Topics\n\n\n\n\nData Analysis\nR, visualization, exploratory analysis\n\n\nDatabase Systems\nSQL, DuckDB, schema design, DDL\n\n\nComputer Science Theory\nFormal languages, PDAs, CFGs, Pumping Lemma\n\n\nStatistical Methods\nRegression, power series, calculus\n\n\nData Science Seminar\nDonoho’s “50 Years of Data Science,” field history"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Sabin Ku Shah",
+    "section": "",
+    "text": "Data Science Student · Lawrence University\n    \n      Welcome! I'm a data science student passionate about turning data into \n      stories that matter. My work spans statistical modeling, \n      natural language processing, and data visualization, always with an eye \n      toward real-world impact.\n    \n  \n    \n      \n        🔗 LinkedIn\n      \n      \n        🐙 GitHub"
+  },
+  {
+    "objectID": "projects/Project_3_Template.html",
+    "href": "projects/Project_3_Template.html",
+    "title": "Data Science Job Market Analysis: Salaries, Ratings, and Skills",
+    "section": "",
+    "text": "Ever wonder why one data science job sounds completely different from another, even when the titles are similar? Some emphasize coding, others focus on analytics or AI, and salaries and company ratings are all over the place. Behind these listings are patterns that reveal what skills and qualities employers really value, and we decided to explore them.\nBy diving into more than seven hundred real world job postings, we cleaned and standardized salaries using regular expressions, measured the tone of descriptions with sentiment analysis, broke the text into individual words through tokenization, and highlighted the most distinctive terms for each role using TF-IDF. The result is a clear, data-driven look at how salaries, language, and skills differ across data science positions, perfect for job seekers, recruiters, or anyone curious about the hidden patterns in the tech job market."
+  },
+  {
+    "objectID": "projects/Project_3_Template.html#introduction",
+    "href": "projects/Project_3_Template.html#introduction",
+    "title": "Data Science Job Market Analysis: Salaries, Ratings, and Skills",
+    "section": "",
+    "text": "Ever wonder why one data science job sounds completely different from another, even when the titles are similar? Some emphasize coding, others focus on analytics or AI, and salaries and company ratings are all over the place. Behind these listings are patterns that reveal what skills and qualities employers really value, and we decided to explore them.\nBy diving into more than seven hundred real world job postings, we cleaned and standardized salaries using regular expressions, measured the tone of descriptions with sentiment analysis, broke the text into individual words through tokenization, and highlighted the most distinctive terms for each role using TF-IDF. The result is a clear, data-driven look at how salaries, language, and skills differ across data science positions, perfect for job seekers, recruiters, or anyone curious about the hidden patterns in the tech job market."
+  },
+  {
+    "objectID": "projects/Project_3_Template.html#data-background",
+    "href": "projects/Project_3_Template.html#data-background",
+    "title": "Data Science Job Market Analysis: Salaries, Ratings, and Skills",
+    "section": "Data Background",
+    "text": "Data Background\nThe analysis in this project is based on a public dataset sourced from Kaggle titled “700+ Jobs Data of AI and Data Fields 2025”, compiled by Prince Khunt. The dataset contains 735 real world job postings across a variety of AI and data related roles collected from U.S. based listings, offering a current snapshot of the evolving data science and artificial intelligence job market in 2025.\nThe posting includes information such as company name, company rating, job title, location, salary, employment type, and full job description text. Because the data was scraped directly from online job boards, the raw dataset reflects the messiness of real world hiring data, salaries appear in multiple formats (hourly and yearly), some listings contain missing values, and job titles often overlap despite representing different responsibilities.\nThis makes the dataset particularly valuable for analysis. Rather than relying on curated survey data or self reported compensation figures, these listings represent how employers are actively describing, pricing, and advertising data-focused roles in the market."
+  },
+  {
+    "objectID": "projects/Project_3_Template.html#cleaning-and-standardizing-salary-data-with-regular-expressions",
+    "href": "projects/Project_3_Template.html#cleaning-and-standardizing-salary-data-with-regular-expressions",
+    "title": "Data Science Job Market Analysis: Salaries, Ratings, and Skills",
+    "section": "Cleaning and Standardizing Salary Data with Regular Expressions",
+    "text": "Cleaning and Standardizing Salary Data with Regular Expressions\nOne of the biggest challenges in analyzing job market data is that salary information is rarely standardized. Employers list compensation in a wide range of formats—hourly wages, annual salaries, monthly contracts, or salary ranges—and often use inconsistent text formatting. To make meaningful comparisons across roles, the first step in our analysis was to transform these messy salary strings into a consistent yearly salary metric.\nWe approached this by applying regular expressions (regex) to extract all salary-related numeric values from the raw salary text. After extraction, we separated each salary into a lower bound, upper bound, and salary unit (hourly, daily, monthly, or yearly). Every salary was then converted into a yearly equivalent using standardized assumptions: hourly × 40 × 52, daily × 5 × 52, monthly × 12. For salary ranges, we calculated the midpoint yearly salary as a single representative estimate.\n\nSalary Bracketing for Comparative Analysis\nTo better understand how compensation varies across the market, we grouped each posting into one of three salary brackets:\n\nLow Salary: Under $100,000\nMiddle Salary: $100,000 – $159,999\nHigh Salary: $160,000+\n\n\n\n  salary_unit   n\n1        year 447\n2        &lt;NA&gt; 229\n3        hour  53\n4       month   4\n5         day   2\n\n\n\n\n  salary_bracket   n\n1     Low salary  46\n2  Middle salary 167\n3    High salary 293\n\n\n\n\nSalary Distribution Insights\nThe salary distribution reveals several important patterns. The table above shows that high salary postings are the most common, followed by middle and then low salary roles — suggesting that top-paying positions dominate this dataset of AI and data-focused jobs. The high salary bracket also shows substantially greater spread and variability, reflecting differences in specialization, seniority, and niche expertise. Finally, outliers within each bracket demonstrate that job title alone is often insufficient to determine market value."
+  },
+  {
+    "objectID": "projects/Project_3_Template.html#tokenizing-job-descriptions-to-uncover-common-language-patterns",
+    "href": "projects/Project_3_Template.html#tokenizing-job-descriptions-to-uncover-common-language-patterns",
+    "title": "Data Science Job Market Analysis: Salaries, Ratings, and Skills",
+    "section": "Tokenizing Job Descriptions to Uncover Common Language Patterns",
+    "text": "Tokenizing Job Descriptions to Uncover Common Language Patterns\nTokenization breaks each job description into individual words, enabling quantitative analysis of unstructured text. Each posting was assigned a unique ID, then tokenized with unnest_tokens(). We removed stop words, purely numeric tokens, and non-alphabetic strings to retain only meaningful terms.\n\nIdentifying the Most Frequent Terms in Job Descriptions\n\n\n         word    n\n1        data 6895\n2  experience 5001\n3          ai 3576\n4    business 2130\n5        team 2116\n6    learning 2043\n7     science 1840\n8   solutions 1600\n9   including 1582\n10     models 1548\n\n\nLooking at the most common words, “data” leads the pack, while “experience” highlights the importance of prior skills. Terms like “AI,” “learning,” and “models” point to machine learning emphasis, and “business” and “team” show that collaboration matters too.\n\n\nNetwork Graph Analysis\nThe network graph shows how the 10 most common words co-occur across postings. Stronger connections (green) link terms like “experience,” “data,” and “including,” while lighter edges indicate occasional co-occurrence."
+  },
+  {
+    "objectID": "projects/Project_3_Template.html#sentiment-analysis-of-job-descriptions-under-salaries-and-ratings",
+    "href": "projects/Project_3_Template.html#sentiment-analysis-of-job-descriptions-under-salaries-and-ratings",
+    "title": "Data Science Job Market Analysis: Salaries, Ratings, and Skills",
+    "section": "Sentiment Analysis of Job Descriptions under Salaries and Ratings",
+    "text": "Sentiment Analysis of Job Descriptions under Salaries and Ratings\nUsing the Bing sentiment lexicon, we matched each tokenized word against a dictionary of positive/negative terms to quantify the emotional tone of each posting, then compared sentiment across salary brackets and company rating groups.\n\nGrouping by Company Rating\nCompanies were grouped into four rating tiers: Below 3.5, 3.5–3.9, 4.0–4.4, and 4.5+.\n\n\nComparing Sentiment Across Salary Brackets\n\n\nHeatmap Visualization of Sentiment Intensity\n\n\n\n\n\n\n\n\n\nAcross all salary brackets and company rating groups, the language of job postings remains overwhelmingly positive — around 82–84% of sentiment words carry a positive tone. This suggests that employers consistently frame their postings to emphasize opportunity and skills regardless of pay level or company reputation."
+  },
+  {
+    "objectID": "projects/Project_3_Template.html#using-tf-idf-to-identify-distinctive-skills-by-role-type",
+    "href": "projects/Project_3_Template.html#using-tf-idf-to-identify-distinctive-skills-by-role-type",
+    "title": "Data Science Job Market Analysis: Salaries, Ratings, and Skills",
+    "section": "Using TF-IDF to Identify Distinctive Skills by Role Type",
+    "text": "Using TF-IDF to Identify Distinctive Skills by Role Type\nTF-IDF highlights words that are important within one group of documents but uncommon across others — revealing the skills that best distinguish one type of data science role from another.\n\nVisualizing Distinctive Terms by Position Type\n\n\n\n\n\n\n\n\n\nAI / Machine Learning roles emphasize tools like Azure and LLM; Data Engineering highlights warehousing and pipelines; Statistics / Quant is dominated by statistical rigor terms; Analytics / BI focuses on dashboards and optimization; Leadership blends technical and managerial vocabulary."
+  },
+  {
+    "objectID": "projects/Project_3_Template.html#conclusion",
+    "href": "projects/Project_3_Template.html#conclusion",
+    "title": "Data Science Job Market Analysis: Salaries, Ratings, and Skills",
+    "section": "Conclusion",
+    "text": "Conclusion\nAnalyzing hundreds of data science job postings has revealed clear patterns in how employers communicate expectations, priorities, and skills. Across salary brackets and company rating groups, job posting language remains overwhelmingly positive. TF-IDF analysis highlights how different roles prioritize distinct skills: AI/ML positions focus on cloud tools and deep learning, Data Engineering emphasizes infrastructure, Analytics/BI concentrates on dashboards and quantitative analysis, and Statistics/Quant underscores analytical rigor. Whether you are a job seeker, recruiter, or industry observer, this analysis demonstrates how text, sentiment, and term relevance can reveal the nuances that make each data science role unique."
+  },
+  {
+    "objectID": "projects/Project_3_Template.html#references",
+    "href": "projects/Project_3_Template.html#references",
+    "title": "Data Science Job Market Analysis: Salaries, Ratings, and Skills",
+    "section": "References",
+    "text": "References\n\nhttps://www.kaggle.com/datasets/princekhunt19/700-jobs-data-of-ai-and-data-fields-2025\nhttps://www.r-bloggers.com/2022/07/network-graphs-in-r/"
+  },
+  {
+    "objectID": "projects/poster.html",
+    "href": "projects/poster.html",
+    "title": "Eight Statistical Ideas That Shaped the Last 50 Years",
+    "section": "",
+    "text": "Overview\nPaper: Gelman & Vehtari (2021), JASA : a review of the eight most influential statistical ideas since ~1970.\nCentral thesis: Statistics shifted from closed-form theory toward computing-heavy, uncertainty-aware workflows integrating prediction, causality, and communication.\nWhy it matters: These are frameworks each opened entirely new modes of statistical thinking that enabled modern data science.\n\n\nThe Eight Ideas at a Glance\n\n\n\n\n\n\n\n\n\n\n#\nIdea\nCore Insight\n\n\n\n\n1\nCounterfactual Causal Inference\nCausal effects via potential outcomes; assumptions explicit\n\n\n2\nBootstrap & Simulation\nResampling replaces closed-form math for uncertainty\n\n\n3\nRegularization\nHigh-dimensional fits stay stable via penalties\n\n\n4\nBayesian Multilevel Models\nPartial pooling balances local & global information\n\n\n5\nGeneric Computation Algorithms\nEM, MCMC, VI decouple model from inference code\n\n\n6\nAdaptive Decision Analysis\nBayesian optimization & RL extend decision theory\n\n\n7\nRobust Inference\nValid inference even when the model is wrong\n\n\n8\nExploratory Data Analysis\nGraphics-first discovery; visualize before you model\n\n\n\n\n\n\n\nKey Takeaways\n\nFrameworks, not just methods : each idea opened a new way to think about data\nComputing is central : many ideas could not exist without modern hardware\nIdeas interact : bootstrap ↔︎ empirical Bayes; robustness ↔︎ model checking; causal ↔︎ multilevel\nThe “last mile” always needs statistics: prediction ≠ generalization ≠ causation\nDiscuss: Which idea most changed your field : and what comes next?\n\n\n\nReferences\nGelman, A. & Vehtari, A. (2021). What are the most important statistical ideas of the past 50 years? JASA, 116(536), 2087–2097.\nKey works: Efron (1979) · Rubin (1974) · Pearl (2009) · Tibshirani (1996) · Huber (1972) · Tukey (1977) · Wickham (2016) · Dempster et al. (1977) · White (1980) · Sutton & Barto (2018)\n\n\n\n1 · Counterfactual Causal Inference\nThe central challenge: correlation ≠ causation. The potential outcomes framework (Rubin 1974; Pearl 2009) resolves this by defining causal effects as comparisons of what would have happened under different treatments.\n\nPotential outcomes \\(Y_i(1), Y_i(0)\\): treatment effect = \\(Y_i(1) - Y_i(0)\\), but only one is ever observed (the “fundamental problem”)\nIdentification tools: propensity scores (Rosenbaum & Rubin 1983), instrumental variables (Imbens & Angrist 1994), regression discontinuity, DAGs (Pearl)\nModern synthesis: double/debiased ML (Chernozhukov et al. 2018) combines flexible prediction with causal identification\nCausal discovery: learn structure from data using graphical models (Spirtes, Glymour & Scheines 1993)\n\n\nKey shift: Causal estimands are now precisely defined within a statistical model causal inference is no longer a matter of philosophical taste.\n\n\n\n2 · Bootstrap & Simulation-Based Inference\n\n\n\n\n\n\n\n\n\nEfron (1979): resample with replacement → approximate sampling distribution of any statistic, no formulas needed.\n\nKey insight: treat the empirical distribution as a plug-in for the true distribution\nRelated methods: permutation tests, posterior predictive checks (Box 1980), ABC, simulation-based calibration\nImpact: made complex estimators (phylogenetics, survey estimates, time-series) tractable overnight\n\n\n\n3 · Regularization & Overparameterized Models\nThe paradox: using more parameters than data points can give better predictions if you penalize appropriately.\n\n\n\n\n\n\n\n\n\n\nMethods: Ridge, Lasso (Tibshirani 1996), Horseshoe prior, splines, Gaussian processes, deep nets\nMeta-algorithms: Stacking (Wolpert 1992), boosting (Freund & Schapire 1997), Bayesian model averaging\nDouble descent: modern overparameterized models defy classical bias-variance regularization is the key\n\n\n\n4 · Bayesian Multilevel Models\nGroups differ, but not maximally partial pooling (James & Stein 1960) shrinks group estimates toward the global mean, reducing MSE.\n\n\n\n\n\n\n\n\n\n\nCovers: cluster sampling, longitudinal data, meta-analysis, small-area estimation\nSoftware: lme4, Stan (BUGS → Stan → brms) made these routine\nConnection to Bayes: distributional priors on group-level parameters are the hierarchical structure\n\n\n\n5 · Generic Computation Algorithms\nBefore generic algorithms, fitting a new model meant deriving new math. These algorithms decoupled model specification from inference, enabling a Cambrian explosion of applied modeling.\n\n\n\n\n\n\n\n\nAlgorithm\nYear\nKey idea\n\n\n\n\nEM\n1977\nAlternate between imputing missing data and maximizing likelihood\n\n\nGibbs sampler\n1984/90\nSample each parameter conditional on all others\n\n\nHMC / NUTS\n1987/2011\nUse gradient info to propose efficient MCMC moves\n\n\nParticle filters\n1993\nSequential Monte Carlo for state-space models\n\n\nVariational inference\n1999\nApproximate posterior with a tractable family\n\n\n\nProbabilistic programming (Stan, Pyro, NumPyro, TensorFlow Probability) is the culmination: write a model, get inference automatically.\n\n\n6 · Adaptive Decision Analysis\nBeyond one-shot inference learn and decide sequentially:\n\nBayesian optimization (Mockus 1974): efficiently find the maximum of an expensive black-box function by building a probabilistic surrogate (Gaussian process)\nReinforcement learning (Sutton & Barto): an agent learns a policy by interacting with an environment; reward-maximizing behavior emerges\nA/B testing at scale: online platforms now run thousands of adaptive experiments simultaneously\nGANs, autoencoders: unsupervised learning methods that discover latent structure decision-making without explicit labels\n\n\nApplication: AlphaGo (Silver et al. 2017) combined deep nets + RL + MCMC tree search all ideas from this paper.\n\n\n\n7 · Robust Inference & the M-open World\nClassical inference assumes the model is correct (M-closed). Robust inference asks: what if it isn’t?\n\nHuber (1972): M-estimators that downweight outliers; minimax-optimal under contamination\nWhite (1980) sandwich SEs: valid standard errors even under heteroskedasticity/misspecification ubiquitous in economics\nPartial identification (Manski 1990): when assumptions are too strong, bound the estimand instead of point-identifying it\nM-open framework: explicitly model the possibility that the true DGP is outside your model class\nConnection: robust inference ↔︎ model checking ↔︎ exploratory data analysis form a virtuous cycle\n\n\n\n8 · Exploratory Data Analysis\nTukey (1977) argued: look at your data before you model it. This seems obvious now because EDA won.\n\n\n\n\n\n\n\n\n\n\nTukey (1977) → S → R → ggplot2 (Wickham 2016): a direct lineage\nGrammar of Graphics (Wilkinson 2005) formalized statistical graphics combinatorics\nExploratory model analysis: extend EDA to complex fits posterior predictive checks, residual plots\nModern view: EDA is not pre-modeling; it is modeling, iteratively\n\n\n\nUnifying Themes & Future Directions\nWhat these eight ideas share:\n\nEach opened a new mode of thinking, not just a new technique\nAll were enabled or amplified by computing none could have flourished pre-1970\nThey are deeply interconnected: bootstrap ↔︎ empirical Bayes; robustness ↔︎ model checking; causal inference ↔︎ multilevel models\n\nThe “last-mile” problem:\nEven as ML prediction scales to arbitrary complexity, generalizing from sample → population, treated → control, and observed → causal will always require statistical reasoning.\nActive frontiers: Interpretable ML + sensitivity analysis · Causal inference with flexible ML · Uncertainty quantification in deep learning · Reproducibility via multilevel shrinkage"
+  }
+]

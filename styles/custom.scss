@@ -1,0 +1,33 @@
+/*-- scss:defaults --*/
+
+// ─── Earthy Palette ───────────────────────────────────────────────
+$clay:       #C07850;
+$terracotta: #A0522D;
+$sand:       #E8D5B7;
+$parchment:  #F5EFE6;
+$bark:       #5C3D2E;
+$moss:       #7A8C6E;
+$charcoal:   #2C2825;
+$cream:      #FDFAF6;
+
+// ─── Quarto Overrides ─────────────────────────────────────────────
+$body-bg:           $cream;
+$body-color:        $charcoal;
+$link-color:        $terracotta;
+$link-hover-color:  $bark;
+
+$navbar-bg:         $bark;
+$navbar-fg:         $sand;
+$navbar-hl:         $clay;
+
+$footer-bg:         $bark;
+$footer-fg:         $sand;
+
+$headings-color:    $bark;
+$headings-font-weight: 600;
+
+$font-family-sans-serif: 'Lora', 'Georgia', serif;
+$font-family-monospace:  'Fira Code', monospace;
+
+/*-- scss:rules --*/
+// (additional rules are in custom.css)

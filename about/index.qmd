@@ -1,0 +1,34 @@
+---
+title: "About Me"
+page-layout: full
+toc: false
+---
+
+```{=html}
+<div class="hero" style="padding-top: 2rem;">
+  <div class="hero-photo">
+   <img src="../sabin_profile.jpg" alt="Photo of Sabin Ku Shah" />
+  </div>
+  <div class="hero-text">
+    <h1>Sabin Ku Shah</h1>
+    <p class="tagline">Data Science Student · Lawrence University</p>
+    <div class="social-links">
+      <a class="social-btn" href="https://linkedin.com/in/shahsabin11" target="_blank">🔗 LinkedIn</a>
+      <a class="social-btn" href="https://github.com/shahsabin11" target="_blank">🐙 GitHub</a>
+    </div>
+  </div>
+</div>
+```
+
+## Background
+
+I am a junior at Lawrence University majoring in computer science and data science. I am originally from Nepal.
+
+I have a strong interest in data journalism, natural language processing, and the intersection of data and storytelling. My coursework has spanned statistical modeling, database systems, and neural networks, and I enjoy applying these tools to real-world datasets.
+
+## Education
+
+**Lawrence University** · Appleton, WI  
+B.A. in Data Science *(Expected: 2027)*  
+Relevant coursework: Data Analysis, Database Systems, Computer Science Theory, Statistical Methods
+

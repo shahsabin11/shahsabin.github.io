@@ -1,0 +1,46 @@
+---
+title: "Skills & Tools"
+toc: true
+---
+
+## Technical Skills
+
+::: {.skills-box}
+### Languages & Frameworks
+**R** - tidyverse, ggplot2, tidytext, posterdown, leaflet, magick, av  
+**Python** - pandas, matplotlib, scikit-learn  
+**SQL** - DuckDB, relational database design, DDL/DML  
+**HTML / CSS** - web publishing, Quarto customization  
+:::
+
+::: {.skills-box}
+### Tools & Platforms
+**Quarto** - documents, presentations (RevealJS), websites, posters  
+**Git & GitHub** - version control, collaborative workflows  
+**Excel** - Solver optimization, VBA macros, dynamic charts, linear programming  
+**Posit Cloud / RStudio** - primary development environment  
+:::
+
+::: {.skills-box}
+### Methods & Approaches
+**Natural Language Processing** - TF-IDF, sentiment analysis (AFINN lexicon), tokenization  
+**Statistical Modeling** - regression, demand curve fitting, power/exponential models  
+**Data Visualization** - ggplot2, interactive maps, Leaflet choropleth maps  
+**Database Design** - schema design, foreign key constraints, DDL workflows  
+**Linear Programming** - Simplex LP, Solver optimization, multi-plant models  
+:::
+
+---
+
+## Domain Interests
+
+::: {.skills-box}
+**Data Journalism** - telling data-driven stories for general audiences  
+**Labor Market Analysis** - NLP on job postings, skill demand trends  
+**Health Data** - health financing, spending patterns, global comparisons  
+**Geopolitical & Financial Data** - crisis impact analysis, capital rotation  
+**Content Strategy** - blog writing, social media analytics  
+:::
+
+---
+

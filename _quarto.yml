@@ -1,22 +1,46 @@
 project:
   type: website
-  output-dir: docs
+  output-dir: _site
+  resources:
+    - "styles/custom.css"
 
 website:
-  title: "project"
+  title: "Sabin Ku Shah"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: about/index.qmd
+        text: About
+      - text: Projects
+        href: projects/index.qmd
+        menu:
+          - href: Project_2_Template.qmd
+            text: "Project 2 - Health Financing"
+          - href: Project_3_Template.qmd
+            text: "Project 3 - Jobs Dataset"
+          - href: projects/project4.qmd
+            text: "Project 4 - [Placeholder]"
+          - href: projects/poster.rmd
+            text: "Project 5 - Poster & Reflection"
+      - href: projects/skills.qmd
+        text: Skills
+     
+    right:
+      - icon: linkedin
+        href: "https://www.linkedin.com/in/shahsabin11/"
+        aria-label: LinkedIn
+      - icon: github
+        href: "https://github.com/shahsabin11"
+        aria-label: GitHub
+
+
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
-    css: styles.css
+    theme: [cosmo, styles/custom.scss]
+    css: styles/custom.css
     toc: true
-
-
-
+    toc-depth: 3
+    smooth-scroll: true
+    highlight-style: arrow

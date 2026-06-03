@@ -2,9 +2,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "project",
+    "title": "YOUR NAME",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "Data Science Student · Lawrence University\n    \n      Welcome! I'm a data science student passionate about turning data into \n      stories that matter. My work spans data journalism, statistical modeling, \n      natural language processing, and data visualization — always with an eye \n      toward real-world impact.\n    \n    \n    \n      \n        🔗 LinkedIn\n      \n      \n        🐙 GitHub"
   },
   {
     "objectID": "about.html",
@@ -12,5 +12,26 @@
     "title": "About",
     "section": "",
     "text": "About this site"
+  },
+  {
+    "objectID": "index.html#featured-projects",
+    "href": "index.html#featured-projects",
+    "title": "YOUR NAME",
+    "section": "Featured Projects",
+    "text": "Featured Projects\n\nData Science · Analysis · R · Python\n\n\n\n  \n    Health Financing Analysis\n    Exploring patterns in global health spending and financing schemes using DuckDB and R.\n    SQL\n    DuckDB\n    R\n    \n    View Project →\n  \n\n  \n    Jobs Dataset Analysis\n    TF-IDF and text analysis of job postings to uncover labor market trends and skill demands.\n    R\n    NLP\n    tidytext\n    \n    View Project →\n  \n\n  \n    [Project 4 Name]\n    [Brief description of project 4 — add when ready.]\n    R\n    \n    View Project →\n  \n\n  \n    Data Science Poster & Reflection\n    Academic poster on David Donoho's \"50 Years of Data Science,\" built with R's posterdown package.\n    R\n    posterdown\n    Quarto\n    \n    View Project →"
+  },
+  {
+    "objectID": "index.html#r-package",
+    "href": "index.html#r-package",
+    "title": "YOUR NAME",
+    "section": "R Package",
+    "text": "R Package\nI developed an R package as part of my coursework. Click below to explore the package documentation.\nExplore the R Package →"
+  },
+  {
+    "objectID": "index.html#skills-tools",
+    "href": "index.html#skills-tools",
+    "title": "YOUR NAME",
+    "section": "Skills & Tools",
+    "text": "Skills & Tools\n\nTechnical\nLanguages: R · Python · SQL · HTML/CSS\nTools: Quarto · DuckDB · Git/GitHub · Excel · Tidyverse · ggplot2 · tidytext\nMethods: Statistical Modeling · NLP · Data Visualization · Linear Programming\n\n\nDomain Interests\nData Journalism · Labor Market Analysis · Health Data · Geopolitical Data · Content Strategy"
   }
 ]

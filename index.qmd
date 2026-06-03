@@ -1,7 +1,34 @@
 ---
-title: "project"
+title: ""
+page-layout: full
+toc: false
 ---
 
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+```{=html}
+<!--  Hero  -->
+<div class="hero">
+  <div class="hero-photo">
+   
+   <img src="sabin_profile.jpg" alt="Professional photo" />
+  </div>
+  <div class="hero-text">
+    <h1>Sabin Ku Shah</h1>
+    <p class="tagline">Data Science Student · Lawrence University</p>
+    <p>
+      Welcome! I'm a data science student passionate about turning data into 
+      stories that matter. My work spans statistical modeling, 
+      natural language processing, and data visualization, always with an eye 
+      toward real-world impact.
+    </p>
+  
+    <div class="social-links">
+      <a class="social-btn" href="https://www.linkedin.com/in/shahsabin11/" target="_blank">
+        🔗 LinkedIn
+      </a>
+      <a class="social-btn" href="https://github.com/shahsabin11" target="_blank">
+        🐙 GitHub
+      </a>
+    </div>
+  </div>
+</div>
+```
