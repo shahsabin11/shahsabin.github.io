@@ -49,7 +49,15 @@ toc: false
     <span class="card-tag">posterdown</span>
     <span class="card-tag">Quarto</span>
     <br>
-    <a class="btn-project" href="https://m3insurance.streamlit.app/" target="_blank">View Project →</a>
+    <a class="btn-project" href="https://m3insurance.streamlit.app/" target="_blank">View Project   →</a>
+  </div>
+  
+  <div class="project-card">
+    <h3>Poster Presentation</h3>
+    <p>A poster on the paper written by Andrew Gelman and Aki Vehtari titled,"What are the most important statistical ideas of the last 50 years?". The poster summarizes the topics the authors touched base on, and tries to provide an analysis on the developements in data science in the last 50 years.</p>
+    <span class="card-tag">Presentation</span>
+    <br>
+    <a class="btn-project" href="poster.Rmd">View Project →</a>
   </div>
 
 </div>
