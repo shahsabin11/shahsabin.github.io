@@ -2,36 +2,71 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "YOUR NAME",
+    "title": "Sabin Ku Shah",
     "section": "",
-    "text": "Data Science Student · Lawrence University\n    \n      Welcome! I'm a data science student passionate about turning data into \n      stories that matter. My work spans data journalism, statistical modeling, \n      natural language processing, and data visualization — always with an eye \n      toward real-world impact.\n    \n    \n    \n      \n        🔗 LinkedIn\n      \n      \n        🐙 GitHub"
+    "text": "Data Science Student · Lawrence University\n    \n      Welcome! I'm a data science student passionate about turning data into \n      stories that matter. My work spans statistical modeling, \n      natural language processing, and data visualization, always with an eye \n      toward real-world impact.\n    \n  \n    \n      \n        🔗 LinkedIn\n      \n      \n        🐙 GitHub"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "projects/poster.html",
+    "href": "projects/poster.html",
+    "title": "Eight Statistical Ideas That Shaped the Last 50 Years",
     "section": "",
-    "text": "About this site"
+    "text": "Overview\nPaper: Gelman & Vehtari (2021), JASA : a review of the eight most influential statistical ideas since ~1970.\nCentral thesis: Statistics shifted from closed-form theory toward computing-heavy, uncertainty-aware workflows integrating prediction, causality, and communication.\nWhy it matters: These are frameworks each opened entirely new modes of statistical thinking that enabled modern data science.\n\n\nThe Eight Ideas at a Glance\n\n\n\n\n\n\n\n\n\n\n#\nIdea\nCore Insight\n\n\n\n\n1\nCounterfactual Causal Inference\nCausal effects via potential outcomes; assumptions explicit\n\n\n2\nBootstrap & Simulation\nResampling replaces closed-form math for uncertainty\n\n\n3\nRegularization\nHigh-dimensional fits stay stable via penalties\n\n\n4\nBayesian Multilevel Models\nPartial pooling balances local & global information\n\n\n5\nGeneric Computation Algorithms\nEM, MCMC, VI decouple model from inference code\n\n\n6\nAdaptive Decision Analysis\nBayesian optimization & RL extend decision theory\n\n\n7\nRobust Inference\nValid inference even when the model is wrong\n\n\n8\nExploratory Data Analysis\nGraphics-first discovery; visualize before you model\n\n\n\n\n\n\n\nKey Takeaways\n\nFrameworks, not just methods : each idea opened a new way to think about data\nComputing is central : many ideas could not exist without modern hardware\nIdeas interact : bootstrap ↔︎ empirical Bayes; robustness ↔︎ model checking; causal ↔︎ multilevel\nThe “last mile” always needs statistics: prediction ≠ generalization ≠ causation\nDiscuss: Which idea most changed your field : and what comes next?\n\n\n\nReferences\nGelman, A. & Vehtari, A. (2021). What are the most important statistical ideas of the past 50 years? JASA, 116(536), 2087–2097.\nKey works: Efron (1979) · Rubin (1974) · Pearl (2009) · Tibshirani (1996) · Huber (1972) · Tukey (1977) · Wickham (2016) · Dempster et al. (1977) · White (1980) · Sutton & Barto (2018)\n\n\n\n1 · Counterfactual Causal Inference\nThe central challenge: correlation ≠ causation. The potential outcomes framework (Rubin 1974; Pearl 2009) resolves this by defining causal effects as comparisons of what would have happened under different treatments.\n\nPotential outcomes \\(Y_i(1), Y_i(0)\\): treatment effect = \\(Y_i(1) - Y_i(0)\\), but only one is ever observed (the “fundamental problem”)\nIdentification tools: propensity scores (Rosenbaum & Rubin 1983), instrumental variables (Imbens & Angrist 1994), regression discontinuity, DAGs (Pearl)\nModern synthesis: double/debiased ML (Chernozhukov et al. 2018) combines flexible prediction with causal identification\nCausal discovery: learn structure from data using graphical models (Spirtes, Glymour & Scheines 1993)\n\n\nKey shift: Causal estimands are now precisely defined within a statistical model causal inference is no longer a matter of philosophical taste.\n\n\n\n2 · Bootstrap & Simulation-Based Inference\n\n\n\n\n\n\n\n\n\nEfron (1979): resample with replacement → approximate sampling distribution of any statistic, no formulas needed.\n\nKey insight: treat the empirical distribution as a plug-in for the true distribution\nRelated methods: permutation tests, posterior predictive checks (Box 1980), ABC, simulation-based calibration\nImpact: made complex estimators (phylogenetics, survey estimates, time-series) tractable overnight\n\n\n\n3 · Regularization & Overparameterized Models\nThe paradox: using more parameters than data points can give better predictions if you penalize appropriately.\n\n\n\n\n\n\n\n\n\n\nMethods: Ridge, Lasso (Tibshirani 1996), Horseshoe prior, splines, Gaussian processes, deep nets\nMeta-algorithms: Stacking (Wolpert 1992), boosting (Freund & Schapire 1997), Bayesian model averaging\nDouble descent: modern overparameterized models defy classical bias-variance regularization is the key\n\n\n\n4 · Bayesian Multilevel Models\nGroups differ, but not maximally partial pooling (James & Stein 1960) shrinks group estimates toward the global mean, reducing MSE.\n\n\n\n\n\n\n\n\n\n\nCovers: cluster sampling, longitudinal data, meta-analysis, small-area estimation\nSoftware: lme4, Stan (BUGS → Stan → brms) made these routine\nConnection to Bayes: distributional priors on group-level parameters are the hierarchical structure\n\n\n\n5 · Generic Computation Algorithms\nBefore generic algorithms, fitting a new model meant deriving new math. These algorithms decoupled model specification from inference, enabling a Cambrian explosion of applied modeling.\n\n\n\n\n\n\n\n\nAlgorithm\nYear\nKey idea\n\n\n\n\nEM\n1977\nAlternate between imputing missing data and maximizing likelihood\n\n\nGibbs sampler\n1984/90\nSample each parameter conditional on all others\n\n\nHMC / NUTS\n1987/2011\nUse gradient info to propose efficient MCMC moves\n\n\nParticle filters\n1993\nSequential Monte Carlo for state-space models\n\n\nVariational inference\n1999\nApproximate posterior with a tractable family\n\n\n\nProbabilistic programming (Stan, Pyro, NumPyro, TensorFlow Probability) is the culmination: write a model, get inference automatically.\n\n\n6 · Adaptive Decision Analysis\nBeyond one-shot inference learn and decide sequentially:\n\nBayesian optimization (Mockus 1974): efficiently find the maximum of an expensive black-box function by building a probabilistic surrogate (Gaussian process)\nReinforcement learning (Sutton & Barto): an agent learns a policy by interacting with an environment; reward-maximizing behavior emerges\nA/B testing at scale: online platforms now run thousands of adaptive experiments simultaneously\nGANs, autoencoders: unsupervised learning methods that discover latent structure decision-making without explicit labels\n\n\nApplication: AlphaGo (Silver et al. 2017) combined deep nets + RL + MCMC tree search all ideas from this paper.\n\n\n\n7 · Robust Inference & the M-open World\nClassical inference assumes the model is correct (M-closed). Robust inference asks: what if it isn’t?\n\nHuber (1972): M-estimators that downweight outliers; minimax-optimal under contamination\nWhite (1980) sandwich SEs: valid standard errors even under heteroskedasticity/misspecification ubiquitous in economics\nPartial identification (Manski 1990): when assumptions are too strong, bound the estimand instead of point-identifying it\nM-open framework: explicitly model the possibility that the true DGP is outside your model class\nConnection: robust inference ↔︎ model checking ↔︎ exploratory data analysis form a virtuous cycle\n\n\n\n8 · Exploratory Data Analysis\nTukey (1977) argued: look at your data before you model it. This seems obvious now because EDA won.\n\n\n\n\n\n\n\n\n\n\nTukey (1977) → S → R → ggplot2 (Wickham 2016): a direct lineage\nGrammar of Graphics (Wilkinson 2005) formalized statistical graphics combinatorics\nExploratory model analysis: extend EDA to complex fits posterior predictive checks, residual plots\nModern view: EDA is not pre-modeling; it is modeling, iteratively\n\n\n\nUnifying Themes & Future Directions\nWhat these eight ideas share:\n\nEach opened a new mode of thinking, not just a new technique\nAll were enabled or amplified by computing none could have flourished pre-1970\nThey are deeply interconnected: bootstrap ↔︎ empirical Bayes; robustness ↔︎ model checking; causal inference ↔︎ multilevel models\n\nThe “last-mile” problem:\nEven as ML prediction scales to arbitrary complexity, generalizing from sample → population, treated → control, and observed → causal will always require statistical reasoning.\nActive frontiers: Interpretable ML + sensitivity analysis · Causal inference with flexible ML · Uncertainty quantification in deep learning · Reproducibility via multilevel shrinkage"
   },
   {
-    "objectID": "index.html#featured-projects",
-    "href": "index.html#featured-projects",
-    "title": "YOUR NAME",
+    "objectID": "projects/skills.html",
+    "href": "projects/skills.html",
+    "title": "Skills & Tools",
+    "section": "",
+    "text": "R - tidyverse, ggplot2, tidytext, posterdown, leaflet, magick, av\nPython - pandas, matplotlib, scikit-learn\nSQL - DuckDB, relational database design, DDL/DML\nHTML / CSS - web publishing, Quarto customization\n\n\n\nQuarto - documents, presentations (RevealJS), websites, posters\nGit & GitHub - version control, collaborative workflows\nExcel - Solver optimization, VBA macros, dynamic charts, linear programming\nPosit Cloud / RStudio - primary development environment\n\n\n\nNatural Language Processing - TF-IDF, sentiment analysis (AFINN lexicon), tokenization\nStatistical Modeling - regression, demand curve fitting, power/exponential models\nData Visualization - ggplot2, interactive maps, Leaflet choropleth maps\nDatabase Design - schema design, foreign key constraints, DDL workflows\nLinear Programming - Simplex LP, Solver optimization, multi-plant models"
+  },
+  {
+    "objectID": "projects/skills.html#technical-skills",
+    "href": "projects/skills.html#technical-skills",
+    "title": "Skills & Tools",
+    "section": "",
+    "text": "R - tidyverse, ggplot2, tidytext, posterdown, leaflet, magick, av\nPython - pandas, matplotlib, scikit-learn\nSQL - DuckDB, relational database design, DDL/DML\nHTML / CSS - web publishing, Quarto customization\n\n\n\nQuarto - documents, presentations (RevealJS), websites, posters\nGit & GitHub - version control, collaborative workflows\nExcel - Solver optimization, VBA macros, dynamic charts, linear programming\nPosit Cloud / RStudio - primary development environment\n\n\n\nNatural Language Processing - TF-IDF, sentiment analysis (AFINN lexicon), tokenization\nStatistical Modeling - regression, demand curve fitting, power/exponential models\nData Visualization - ggplot2, interactive maps, Leaflet choropleth maps\nDatabase Design - schema design, foreign key constraints, DDL workflows\nLinear Programming - Simplex LP, Solver optimization, multi-plant models"
+  },
+  {
+    "objectID": "projects/skills.html#domain-interests",
+    "href": "projects/skills.html#domain-interests",
+    "title": "Skills & Tools",
+    "section": "Domain Interests",
+    "text": "Domain Interests\n\nData Journalism - telling data-driven stories for general audiences\nLabor Market Analysis - NLP on job postings, skill demand trends\nHealth Data - health financing, spending patterns, global comparisons\nGeopolitical & Financial Data - crisis impact analysis, capital rotation\nContent Strategy - blog writing, social media analytics"
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Data Science · Analysis · R · Python"
+  },
+  {
+    "objectID": "projects/index.html#featured-projects",
+    "href": "projects/index.html#featured-projects",
+    "title": "Projects",
     "section": "Featured Projects",
-    "text": "Featured Projects\n\nData Science · Analysis · R · Python\n\n\n\n  \n    Health Financing Analysis\n    Exploring patterns in global health spending and financing schemes using DuckDB and R.\n    SQL\n    DuckDB\n    R\n    \n    View Project →\n  \n\n  \n    Jobs Dataset Analysis\n    TF-IDF and text analysis of job postings to uncover labor market trends and skill demands.\n    R\n    NLP\n    tidytext\n    \n    View Project →\n  \n\n  \n    [Project 4 Name]\n    [Brief description of project 4 — add when ready.]\n    R\n    \n    View Project →\n  \n\n  \n    Data Science Poster & Reflection\n    Academic poster on David Donoho's \"50 Years of Data Science,\" built with R's posterdown package.\n    R\n    posterdown\n    Quarto\n    \n    View Project →"
+    "text": "Featured Projects\n\n\n  \n    Health Financing Analysis\n    Exploring patterns in global health spending and financing schemes using DuckDB and R.\n    SQL\n    DuckDB\n    R\n    \n    View Project →\n  \n\n  \n    Jobs Dataset Analysis\n    TF-IDF and text analysis of job postings to uncover labor market trends and skill demands.\n    R\n    NLP\n    tidytext\n    \n    View Project →\n  \n\n  \n    R package - safecleanr\n    An R package that provides beginner-friendly tools for common data cleaning tasks.\n    Functions include handling missing values via removal or imputation,\n    safely joining two data frames with key validation, and generating\n    quick summary statistics for numeric columns.\n    R\n    \n    View Project →\n  \n\n \n    Insurance app\n    An insurance app built to determine the charges easily.\n    R\n    posterdown\n    Quarto\n    \n    View Project →"
   },
   {
-    "objectID": "index.html#r-package",
-    "href": "index.html#r-package",
-    "title": "YOUR NAME",
-    "section": "R Package",
-    "text": "R Package\nI developed an R package as part of my coursework. Click below to explore the package documentation.\nExplore the R Package →"
+    "objectID": "about/index.html",
+    "href": "about/index.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Data Science Student · Lawrence University\n    \n      🔗 LinkedIn\n      🐙 GitHub"
   },
   {
-    "objectID": "index.html#skills-tools",
-    "href": "index.html#skills-tools",
-    "title": "YOUR NAME",
-    "section": "Skills & Tools",
-    "text": "Skills & Tools\n\nTechnical\nLanguages: R · Python · SQL · HTML/CSS\nTools: Quarto · DuckDB · Git/GitHub · Excel · Tidyverse · ggplot2 · tidytext\nMethods: Statistical Modeling · NLP · Data Visualization · Linear Programming\n\n\nDomain Interests\nData Journalism · Labor Market Analysis · Health Data · Geopolitical Data · Content Strategy"
+    "objectID": "about/index.html#background",
+    "href": "about/index.html#background",
+    "title": "About Me",
+    "section": "Background",
+    "text": "Background\nI am a junior at Lawrence University majoring in computer science and data science. I am originally from Nepal.\nI have a strong interest in data journalism, natural language processing, and the intersection of data and storytelling. My coursework has spanned statistical modeling, database systems, and neural networks, and I enjoy applying these tools to real-world datasets."
+  },
+  {
+    "objectID": "about/index.html#education",
+    "href": "about/index.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\nLawrence University · Appleton, WI\nB.A. in Data Science (Expected: 2027)\nRelevant coursework: Data Analysis, Database Systems, Computer Science Theory, Statistical Methods"
   }
 ]
